@@ -32,4 +32,5 @@
 - [Release Notes](Release-Notes)
 
 **Download**
+- [Latest release](https://github.com/davegarner/minecraft-server-management/releases)
 - [User Guide (Word)](https://github.com/davegarner/minecraft-server-management/raw/main/docs/Minecraft-Server-Manager-User-Guide.docx)
